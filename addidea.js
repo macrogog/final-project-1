@@ -5,21 +5,21 @@ const ideaForm = document.getElementById("ideaForm");
 const message = document.getElementById("message");
 
 // დარწმუნდი რომ მომხმარებელი ლოგინირებულია
-auth.onAuthStateChanged(user => {
-  if(!user){
+auth.onAuthStateChanged((user) => {
+  if (!user) {
     alert("გთხოვთ შესვლა");
     window.location.href = "index.html";
   }
 });
 
-ideaForm.addEventListener("submit", async e => {
+ideaForm.addEventListener("submit", async (e) => {
   e.preventDefault();
 
   const title = document.getElementById("title").value.trim();
   const topic = document.getElementById("topic").value.trim();
   const description = document.getElementById("description").value.trim();
 
-  if(!title || !topic || !description){
+  if (!title || !topic || !description) {
     message.textContent = "გთხოვთ შეავსოთ ყველა ველი";
     return;
   }
@@ -30,9 +30,9 @@ ideaForm.addEventListener("submit", async e => {
       title,
       topic,
       description,
-      imageUrl: "",           // სურათი ამ ეტაპზე optional
+      imageUrl: "", // სურათი ამ ეტაპზე optional
       createdAt: serverTimestamp(),
-      user: auth.currentUser.email
+      user: auth.currentUser.email,
     });
 
     message.textContent = "✅ იდეა წარმატებით დაემატა!";
@@ -42,10 +42,8 @@ ideaForm.addEventListener("submit", async e => {
     setTimeout(() => {
       window.location.href = "library.html";
     }, 1000);
-
   } catch (error) {
     console.error("IDEA submit failed:", error);
     message.textContent = "❌ იდეის ატვირთვა ვერ მოხერხდა: " + error.message;
   }
 });
-

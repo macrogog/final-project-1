@@ -1,35 +1,3 @@
-<<<<<<< HEAD
-document.addEventListener("DOMContentLoaded", () => {
-  const ideaForm = document.getElementById("ideaForm");
-
-  if (ideaForm) {
-    ideaForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      alert("✅ იდეა წარმატებით დაემატა!");
-      window.location.href = "library.html";
-    });
-  }
-
-  const searchInput = document.getElementById("searchInput");
-  const ideasContainer = document.getElementById("ideasContainer");
-
-  if (searchInput) {
-    searchInput.addEventListener("input", () => {
-      const filter = searchInput.value.toLowerCase();
-      const ideas = ideasContainer.getElementsByClassName("idea-card");
-
-      Array.from(ideas).forEach((idea) => {
-        const text = idea.innerText.toLowerCase();
-        idea.style.display = text.includes(filter) ? "block" : "none";
-      });
-    });
-  }
-});
-
-
-
-
-=======
 import { db } from "./firebase.js";
 import { collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
@@ -50,7 +18,7 @@ async function loadIdeas() {
       return;
     }
 
-    querySnapshot.forEach(doc => {
+    querySnapshot.forEach((doc) => {
       const idea = doc.data();
       const card = document.createElement("div");
       card.classList.add("idea-card");
@@ -87,6 +55,3 @@ async function loadIdeas() {
 }
 
 if (ideasContainer) loadIdeas();
-
-
->>>>>>> ad98208 (initial commit)

@@ -1,85 +1,37 @@
-<<<<<<< HEAD
+
 <!DOCTYPE html>
 <html lang="ka">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>იდეის დამატება</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <!-- Header -->
-  <header class="navbar">
-    <div class="logo">📚 ბიბლიოთეკა</div>
-    <nav>
-      <a href="library.html">მთავარი</a>
-      <a href="addidea.html">იდეის დამატება</a>
-      <a href="index.html">გამოსვლა</a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>იდეის დამატება</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">📚 ბიბლიოთეკა</div>
+      <nav>
+        <a href="library.html">მთავარი</a>
+        <a href="addidea.html">იდეის დამატება</a>
+        <a href="index.html">გამოსვლა</a>
+      </nav>
+    </header>
 
-  <!-- Add Idea Form -->
-  <section class="form-section">
-    <div class="form-box">
-      <h2>დაამატე ახალი იდეა</h2>
-      <form id="ideaForm">
-        <input type="text" placeholder="სათაური" required>
-        <input type="text" placeholder="ავტორი" required>
-        <input type="text" placeholder="თემა" required>
-        <textarea placeholder="იდეის აღწერა..." required></textarea>
-        <button type="submit">გაგზავნა</button>
-      </form>
-    </div>
-  </section>
+    <section class="form-section">
+      <div class="form-box">
+        <h2>დაამატე ახალი იდეა</h2>
+        <form id="ideaForm">
+          <input type="text" id="title" placeholder="სათაური" required />
+          <input type="text" id="topic" placeholder="თემა" required />
+          <textarea id="description" placeholder="აღწერა" required></textarea>
+          <input type="file" id="image" accept="image/*" />
+          <button type="submit">გაგზავნა</button>
+        </form>
+        <p id="message"></p>
+      </div>
+    </section>
 
-  <script src="library.js"></script>
-</body>
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="addidea.js"></script>
+  </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-=======
-<!DOCTYPE html>
-<html lang="ka">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>იდეის დამატება</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="navbar">
-  <div class="logo">📚 ბიბლიოთეკა</div>
-  <nav>
-    <a href="library.html">მთავარი</a>
-    <a href="addidea.html">იდეის დამატება</a>
-    <a href="index.html">გამოსვლა</a>
-  </nav>
-</header>
-
-<section class="form-section">
-  <div class="form-box">
-    <h2>დაამატე ახალი იდეა</h2>
-    <form id="ideaForm">
-      <input type="text" id="title" placeholder="სათაური" required>
-      <input type="text" id="topic" placeholder="თემა" required>
-      <textarea id="description" placeholder="აღწერა" required></textarea>
-      <input type="file" id="image" accept="image/*">
-      <button type="submit">გაგზავნა</button>
-    </form>
-    <p id="message"></p>
-  </div>
-</section>
-
-<script type="module" src="firebase.js"></script>
-<script type="module" src="addidea.js"></script>
-</body>
-</html>
->>>>>>> ad98208 (initial commit)
