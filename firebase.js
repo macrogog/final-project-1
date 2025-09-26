@@ -10,9 +10,8 @@ const firebaseConfig = {
   storageBucket: "final-project-dd160.firebasestorage.app",
   messagingSenderId: "524524920653",
   appId: "1:524524920653:web:1314dd6aeb2c601302e104",
-  measurementId: "G-145LDMERP0"
+  measurementId: "G-145LDMERP0",
 };
-
 
 const app = initializeApp(firebaseConfig);
 

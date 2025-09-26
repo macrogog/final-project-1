@@ -174,3 +174,53 @@ body {
   width: 100%;
   border-radius: 0 0 12px 12px;
 }
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar .logo img {
+  height: 40px;   /* adjust size */
+  margin-right: 10px;
+  border-radius: 8px; /* optional, to match rounded style */
+}
+.navbar .logo img {
+  height: 80px;
+  width: auto; /* keeps proportions */
+}
+.navbar {
+  background: linear-gradient(90deg, #1b6b3c, #249b5a);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+
+  border-radius: 0 0 20px 20px; /* smooth bottom corners */
+}
+.navbar {
+  background: linear-gradient(90deg, #1b6b3c, #249b5a);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+
+  /* round all corners */
+  border-radius: 20px;
+}
+.navbar .nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  padding: 8px 16px;         /* space inside button */
+  border-radius: 12px;       /* smooth edges */
+  background: rgba(255, 255, 255, 0.15); /* subtle background */
+  transition: 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  background: rgba(255, 255, 255, 0.3); /* brighter on hover */
+}
